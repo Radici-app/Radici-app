@@ -5,7 +5,7 @@ import { getFirestore, initializeFirestore, persistentLocalCache, persistentMult
 
 const SALONE = 'radici';
 /* indirizzo del campanello del servizio notifiche (vedi avvisaNotifiche()); vuoto = niente campanello */
-const CAMPANELLO = '';
+const CAMPANELLO = 'https://radix-notifiche.eurogestion.workers.dev/campanello';
 const fbApp = initializeApp({ apiKey: 'AIzaSyCUhd6pXSheUQ6gPhT5OfvprM5dYI2uxz4', authDomain: 'radici-app.firebaseapp.com', projectId: 'radici-app', storageBucket: 'radici-app.firebasestorage.app', messagingSenderId: '602201707324', appId: '1:602201707324:web:88d8681280de279b81c439' });
 const auth = getAuth(fbApp);
 /* progetto di Eurogestion: da qui il gestionale legge solo le "Novità" (pubbliche, scritte da Eurogestion nel suo pannello) */
